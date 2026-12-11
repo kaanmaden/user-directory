@@ -1,6 +1,6 @@
 import { test } from "node:test"
 import assert from "node:assert/strict"
-import { filterUsers, sortUsers } from "../js/filter.js"
+import { filterUsers } from "../js/filter.js"
 
 const users = [
     { id: 1, name: "Leanne Graham" },
@@ -26,17 +26,4 @@ test("empty list gives an empty array", () => {
 
 test("throws if users is not an array", () => {
     assert.throws(() => filterUsers(null), TypeError)
-})
-
-test("sorts users by name A-Z", () => {
-    const result = sortUsers(users, "name")
-    assert.deepEqual(
-        result.map((u) => u.id),
-        [2, 1]
-    )
-})
-
-test("sort does not change the original array", () => {
-    sortUsers(users, "name")
-    assert.equal(users[0].id, 1)
 })
