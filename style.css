@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+#list li {
+    margin-bottom: 8px;
+}
+.fav {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-size: 18px;
+}
+.name {
+    cursor: pointer;
+    font-weight: bold;
+    color: steelblue;
+}
+.posts {
+    font-size: 14px;
+    color: #444;
+}
