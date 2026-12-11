@@ -6,9 +6,5 @@ export default [
     {
         languageOptions: { globals: globals.browser },
         rules: { "no-unused-vars": "warn" }
-    },
-    {
-        files: ["test/**/*.js"],
-        languageOptions: { globals: globals.node }
     }
 ]

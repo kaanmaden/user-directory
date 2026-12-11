@@ -8,8 +8,7 @@
         "start": "npx serve .",
         "test": "node --test",
         "lint": "eslint .",
-        "format": "prettier . --write",
-        "format:check": "prettier . --check"
+        "format": "prettier . --write"
     },
     "license": "ISC",
     "devDependencies": {
